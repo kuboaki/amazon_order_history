@@ -1,0 +1,2 @@
+# amazon_order_history
+Amazonの注文履歴を取得するRubyアプリケーションのリポジトリです。
